@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+/* soft gradient using named colors */
+body {
+    background: linear-gradient(to bottom right, lavender, lightblue);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px gray;
+    transition: 0.4s;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    transition: 0.4s;
+}
+
+form input, 
+form select, 
+form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    transition: 0.4s;
+}
+
+form button {
+    background: mediumpurple;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: blueviolet;
+}
+
+#expense-list {
+    margin-top: 20px;
+    list-style: none;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: whitesmoke;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Dark Mode Button */
+#theme-toggle {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* ----------------------
+   DARK MODE
+----------------------- */
+
+.dark {
+    background: black !important;
+    color: white;
+}
+
+.dark .container {
+    background: dimgray;
+    color: white;
+}
+
+.dark input,
+.dark select {
+    background: gray;
+    color: white;
+    border: 1px solid darkgray;
+}
+
+.dark #expense-list .expense-item {
+    background: gray;
+    color: white;
+}
+
+.dark .delete-btn {
+    background: crimson;
+}
+
+.dark #theme-toggle {
+    background: white;
+    color: black;
+}
