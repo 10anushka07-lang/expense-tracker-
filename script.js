@@ -1,5 +1,6 @@
+// Load expenses from Local Storage
 let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
-
+// DOM Elements
 const form = document.getElementById("expense-form");
 const expenseList = document.getElementById("expense-list");
 const totalEl = document.getElementById("total");
@@ -9,12 +10,12 @@ const filterCategory = document.getElementById("filter-category");
 function renderExpenses() {
     expenseList.innerHTML = "";
     let total = 0;
-
+ // Filter expenses based on selected category
     let filtered = expenses.filter(exp => {
         if (filterCategory.value === "All") return true;
         return exp.category === filterCategory.value;
     });
-
+// Create expense cards dynamically
     filtered.forEach((exp, index) => {
         total += exp.amount;
 
@@ -26,7 +27,7 @@ function renderExpenses() {
         `;
         expenseList.appendChild(li);
     });
-
+ // Update total amount
     totalEl.textContent = total;
 }
 
